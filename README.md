@@ -46,4 +46,6 @@ java -jar app/target/bond-risk-system.jar
 
 ## Команда
 
-<!-- Каждый участник добавляет себя отдельным коммитом в формате «- [Имя Фамилия](https://github.com/username) — модуль». -->
+| Участник | GitHub | Модуль |
+| --- | --- | --- |
+| Даниил Призва | [@Daniilchik](https://github.com/Daniilchik) | `event-calendar` |
