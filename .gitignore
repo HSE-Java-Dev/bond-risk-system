@@ -1,0 +1,13 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Maven
+target/
+out/
+
+# IDE and macOS
+.idea/
+*.iml
+.DS_Store
