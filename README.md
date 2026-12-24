@@ -49,3 +49,4 @@ java -jar app/target/bond-risk-system.jar
 | Участник | GitHub | Модуль |
 | --- | --- | --- |
 | Даниил Призва | [@Daniilchik](https://github.com/Daniilchik) | `event-calendar` |
+| Григорий Смирнов | [@SvoNaR](https://github.com/SvoNaR) | `market-data` |
