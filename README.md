@@ -51,4 +51,4 @@ java -jar app/target/bond-risk-system.jar
 | Даниил Призва | [@Daniilchik](https://github.com/Daniilchik) | `event-calendar` |
 | Григорий Смирнов | [@SvoNaR](https://github.com/SvoNaR) | `market-data`
 |Гришин Дмитрий |[@kenpxrk1] (https://github.com/kenpxrk1) | `portfolio`|
-| Королев Никита | [@mrkorolev](https://github.com/mrkorolev) | `risk evaluation` |
+| Королев Никита | [@mrkorolev](https://github.com/mrkorolev) | `credit-risk` |
